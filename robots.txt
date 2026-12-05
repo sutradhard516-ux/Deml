@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.techcarecomputers.in/sitemap.xml
+Sitemap: https://sutradhard516-ux.github.io/Deml/sitemap.xml
